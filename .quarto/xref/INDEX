@@ -1,0 +1,23 @@
+{
+  "index.qmd": {
+    "index.html": "24b9cbcd"
+  },
+  "about.qmd": {
+    "about.html": "e84ad669"
+  },
+  "relatorio_aula1.qmd": {
+    "relatorio_aula1.html": "27987940"
+  },
+  "relatorio_aula2.qmd": {
+    "relatorio_aula2.html": "69f5aa84"
+  },
+  "relatorio_aula3.qmd": {
+    "relatorio_aula3.html": "fe0d4133"
+  },
+  "relatorio_aula4.qmd": {
+    "relatorio_aula4.html": "b5e494f1"
+  },
+  "relatorio_aula5.qmd": {
+    "relatorio_aula5.html": "86a567b3"
+  }
+}

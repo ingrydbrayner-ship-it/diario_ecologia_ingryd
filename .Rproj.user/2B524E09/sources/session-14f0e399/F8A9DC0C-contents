@@ -1,0 +1,29 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: Diário de Ecologia de Paisagens
+  navbar:
+    left:
+      - href: index.qmd
+      - href: relatorio_aula1.qmd
+        text: "Resumo — Aula 1"
+      - href: relatorio_aula2.qmd
+        text: "Resumo — Aula 2"
+      - href: relatorio_aula3.qmd
+        text: "Resumo — Aula 3"
+      - href: relatorio_aula4.qmd
+        text: "Resumo — Aula 4"
+      - href: relatorio_aula5.qmd
+        text: "Resumo — Aula 5"
+
+format:
+  html:
+    theme:
+      - cosmo
+      - brand
+    css: styles.css
+    toc: true
+
+editor: visual
